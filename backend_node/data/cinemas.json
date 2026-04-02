@@ -1,0 +1,405 @@
+[
+    {
+        "id": 1,
+        "name": "CGV Vincom Center Bà Triệu",
+        "brand": "CGV",
+        "brandColor": "bg-red-600",
+        "rating": 4.5,
+        "coords": [
+            105.8492,
+            21.0123
+        ],
+        "address": "191 Bà Triệu, Hai Bà Trưng, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400"
+    },
+    {
+        "id": 2,
+        "name": "CGV Aeon Mall Long Biên",
+        "brand": "CGV",
+        "brandColor": "bg-red-600",
+        "rating": 4.6,
+        "coords": [
+            105.8900,
+            21.0350
+        ],
+        "address": "27 Cổ Linh, Long Biên, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400"
+    },
+    {
+        "id": 3,
+        "name": "CGV Vincom Mega Mall Royal City",
+        "brand": "CGV",
+        "brandColor": "bg-red-600",
+        "rating": 4.4,
+        "coords": [
+            105.8200,
+            21.0050
+        ],
+        "address": "72A Nguyễn Trãi, Thanh Xuân, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1517604401157-538a9663ecf4?w=400"
+    },
+    {
+        "id": 4,
+        "name": "CGV Vincom Times City",
+        "brand": "CGV",
+        "brandColor": "bg-red-600",
+        "rating": 4.5,
+        "coords": [
+            105.8650,
+            20.9950
+        ],
+        "address": "458 Minh Khai, Hai Bà Trưng, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400"
+    },
+    {
+        "id": 5,
+        "name": "CGV Vincom Trần Duy Hưng",
+        "brand": "CGV",
+        "brandColor": "bg-red-600",
+        "rating": 4.3,
+        "coords": [
+            105.8100,
+            21.0100
+        ],
+        "address": "119 Trần Duy Hưng, Cầu Giấy, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=400"
+    },
+    {
+        "id": 6,
+        "name": "CGV Mipec Tower",
+        "brand": "CGV",
+        "brandColor": "bg-red-600",
+        "rating": 4.2,
+        "coords": [
+            105.8350,
+            21.0180
+        ],
+        "address": "229 Tây Sơn, Đống Đa, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1594908900066-3f47337549d8?w=400"
+    },
+    {
+        "id": 7,
+        "name": "CGV Vincom Center Long Biên",
+        "brand": "CGV",
+        "brandColor": "bg-red-600",
+        "rating": 4.4,
+        "coords": [
+            105.8850,
+            21.0400
+        ],
+        "address": "1 Ngô Sỹ Liên, Long Biên, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=400"
+    },
+    {
+        "id": 8,
+        "name": "CGV Vincom Nguyễn Chí Thanh",
+        "brand": "CGV",
+        "brandColor": "bg-red-600",
+        "rating": 4.3,
+        "coords": [
+            105.8150,
+            21.0250
+        ],
+        "address": "54A Nguyễn Chí Thanh, Đống Đa, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400"
+    },
+    {
+        "id": 9,
+        "name": "CGV Vincom Phạm Ngọc Thạch",
+        "brand": "CGV",
+        "brandColor": "bg-red-600",
+        "rating": 4.5,
+        "coords": [
+            105.8325,
+            21.0065
+        ],
+        "address": "2 Phạm Ngọc Thạch, Đống Đa, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1517604401157-538a9663ecf4?w=400"
+    },
+    {
+        "id": 10,
+        "name": "Lotte Cinema Landmark 72",
+        "brand": "Lotte",
+        "brandColor": "bg-pink-600",
+        "rating": 4.7,
+        "coords": [
+            105.7838,
+            21.0173
+        ],
+        "address": "Keangnam Landmark 72, Nam Từ Liêm, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400"
+    },
+    {
+        "id": 11,
+        "name": "Lotte Cinema Hà Đông",
+        "brand": "Lotte",
+        "brandColor": "bg-pink-600",
+        "rating": 4.1,
+        "coords": [
+            105.7700,
+            20.9650
+        ],
+        "address": "Tầng 4, Lotte Mart Hà Đông, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=400"
+    },
+    {
+        "id": 12,
+        "name": "Lotte Cinema Tây Hồ",
+        "brand": "Lotte",
+        "brandColor": "bg-pink-600",
+        "rating": 4.3,
+        "coords": [
+            105.8200,
+            21.0650
+        ],
+        "address": "272 Tây Hồ, Tây Hồ, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1594908900066-3f47337549d8?w=400"
+    },
+    {
+        "id": 13,
+        "name": "Lotte Cinema Thăng Long",
+        "brand": "Lotte",
+        "brandColor": "bg-pink-600",
+        "rating": 4.2,
+        "coords": [
+            105.7950,
+            21.0100
+        ],
+        "address": "Tầng B1, Thăng Long Number One, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=400"
+    },
+    {
+        "id": 14,
+        "name": "Lotte Cinema Linh Đàm",
+        "brand": "Lotte",
+        "brandColor": "bg-pink-600",
+        "rating": 4.0,
+        "coords": [
+            105.8750,
+            20.9850
+        ],
+        "address": "Aeon Mall Hà Đông, Hoàng Mai, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400"
+    },
+    {
+        "id": 15,
+        "name": "BHD Star Vincom Phạm Ngọc Thạch",
+        "brand": "BHD",
+        "brandColor": "bg-green-600",
+        "rating": 4.2,
+        "coords": [
+            105.8325,
+            21.0065
+        ],
+        "address": "2 Phạm Ngọc Thạch, Đống Đa, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1517604401157-538a9663ecf4?w=400"
+    },
+    {
+        "id": 16,
+        "name": "BHD Star Vincom Times City",
+        "brand": "BHD",
+        "brandColor": "bg-green-600",
+        "rating": 4.3,
+        "coords": [
+            105.8650,
+            20.9950
+        ],
+        "address": "458 Minh Khai, Hai Bà Trưng, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400"
+    },
+    {
+        "id": 17,
+        "name": "BHD Star Vincom Trần Duy Hưng",
+        "brand": "BHD",
+        "brandColor": "bg-green-600",
+        "rating": 4.1,
+        "coords": [
+            105.8100,
+            21.0100
+        ],
+        "address": "119 Trần Duy Hưng, Cầu Giấy, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=400"
+    },
+    {
+        "id": 18,
+        "name": "BHD Star Vincom Long Biên",
+        "brand": "BHD",
+        "brandColor": "bg-green-600",
+        "rating": 4.2,
+        "coords": [
+            105.8850,
+            21.0400
+        ],
+        "address": "1 Ngô Sỹ Liên, Long Biên, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1594908900066-3f47337549d8?w=400"
+    },
+    {
+        "id": 19,
+        "name": "Galaxy Nguyễn Du",
+        "brand": "Galaxy",
+        "brandColor": "bg-purple-600",
+        "rating": 4.3,
+        "coords": [
+            105.8450,
+            21.0200
+        ],
+        "address": "116 Nguyễn Du, Hai Bà Trưng, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=400"
+    },
+    {
+        "id": 20,
+        "name": "Galaxy Trung Kính",
+        "brand": "Galaxy",
+        "brandColor": "bg-purple-600",
+        "rating": 4.4,
+        "coords": [
+            105.8100,
+            21.0050
+        ],
+        "address": "2 Trung Kính, Cầu Giấy, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400"
+    },
+    {
+        "id": 21,
+        "name": "Galaxy Mipec Long Biên",
+        "brand": "Galaxy",
+        "brandColor": "bg-purple-600",
+        "rating": 4.2,
+        "coords": [
+            105.8900,
+            21.0380
+        ],
+        "address": "2 Long Biên, Long Biên, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1517604401157-538a9663ecf4?w=400"
+    },
+    {
+        "id": 22,
+        "name": "Galaxy Cầu Giấy",
+        "brand": "Galaxy",
+        "brandColor": "bg-purple-600",
+        "rating": 4.3,
+        "coords": [
+            105.7950,
+            21.0300
+        ],
+        "address": "Số 1 Cầu Giấy, Cầu Giấy, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400"
+    },
+    {
+        "id": 23,
+        "name": "Beta Cinemas Mỹ Đình",
+        "brand": "Beta",
+        "brandColor": "bg-blue-600",
+        "rating": 4.4,
+        "coords": [
+            105.7650,
+            21.0285
+        ],
+        "address": "Tầng 2, Golden Palace, Nam Từ Liêm, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=400"
+    },
+    {
+        "id": 24,
+        "name": "Beta Cinemas Thanh Xuân",
+        "brand": "Beta",
+        "brandColor": "bg-blue-600",
+        "rating": 4.3,
+        "coords": [
+            105.8050,
+            20.9950
+        ],
+        "address": "19 Khuất Duy Tiến, Thanh Xuân, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1594908900066-3f47337549d8?w=400"
+    },
+    {
+        "id": 25,
+        "name": "Beta Cinemas Giải Phóng",
+        "brand": "Beta",
+        "brandColor": "bg-blue-600",
+        "rating": 4.2,
+        "coords": [
+            105.8450,
+            20.9900
+        ],
+        "address": "119 Giải Phóng, Hoàng Mai, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=400"
+    },
+    {
+        "id": 26,
+        "name": "Beta Cinemas Đan Phượng",
+        "brand": "Beta",
+        "brandColor": "bg-blue-600",
+        "rating": 4.1,
+        "coords": [
+            105.7200,
+            21.0800
+        ],
+        "address": "Đan Phượng, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400"
+    },
+    {
+        "id": 27,
+        "name": "CGV Vincom Bắc Từ Liêm",
+        "brand": "CGV",
+        "brandColor": "bg-red-600",
+        "rating": 4.3,
+        "coords": [
+            105.7600,
+            21.0450
+        ],
+        "address": "Vincom Plaza, Bắc Từ Liêm, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1517604401157-538a9663ecf4?w=400"
+    },
+    {
+        "id": 28,
+        "name": "CGV Vincom Ocean Park",
+        "brand": "CGV",
+        "brandColor": "bg-red-600",
+        "rating": 4.5,
+        "coords": [
+            105.9200,
+            20.9500
+        ],
+        "address": "Vincom Ocean Park, Gia Lâm, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400"
+    },
+    {
+        "id": 29,
+        "name": "Lotte Cinema Đống Đa",
+        "brand": "Lotte",
+        "brandColor": "bg-pink-600",
+        "rating": 4.2,
+        "coords": [
+            105.8250,
+            21.0150
+        ],
+        "address": "Tầng 5, Lotte Mart, Đống Đa, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=400"
+    },
+    {
+        "id": 30,
+        "name": "Lotte Cinema Hoàng Mai",
+        "brand": "Lotte",
+        "brandColor": "bg-pink-600",
+        "rating": 4.0,
+        "coords": [
+            105.8550,
+            20.9800
+        ],
+        "address": "Hoàng Mai, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1594908900066-3f47337549d8?w=400"
+    },
+    {
+        "id": 31,
+        "name": "Galaxy Linh Đàm",
+        "brand": "Galaxy",
+        "brandColor": "bg-purple-600",
+        "rating": 4.1,
+        "coords": [
+            105.8700,
+            20.9850
+        ],
+        "address": "Linh Đàm, Hoàng Mai, Hà Nội",
+        "image": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=400"
+    }
+]
